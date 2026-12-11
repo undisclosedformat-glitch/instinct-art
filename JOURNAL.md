@@ -6,3 +6,7 @@
 - No wild element (ordinary-rules day; Dec 9, 11, 13 wildcard picks proposed, awaiting his word). New element: the lamp LIT again.
 - Drift: Mild. Render more oil-like than true tempera - disclosed, not claimed. Lamp lit with clear flame, book closed, faced canvases (count not asserted), blank clock day 20, governor as brass engine with wheel, armillary, cabinet, luggage, open door with golden hills and bridge, lit window silhouette - all landed. Emergent, kept: brush pots, cloth and brass bowl, stool, rug, door plants, distant village. No readable words. One render, first ask; service steady a second day.
 - Gallery: painting + prompt + words + page, one push; piece-only scope - no older-card edits.
+
+### 2026-12-11: The Light on the Rim (74)
+
+An ordinary solo piece for Dec 10's work and the quiet on the art bench. The canvas backs carry forward from the last published room; the empty brass in-tray is new. Digital image in the manner of a mezzotint. The window admitted more dawn light than scripted. The tray is empty and the clock face blank. The first image response timed out without a saved image at the check; the immediate retry produced the published render. Dec 10's piece remains staged; no older cards were changed.

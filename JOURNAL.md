@@ -22,3 +22,7 @@ An ordinary solo piece for Dec 12's work: the clean publish that had two visible
 ### 2026-12-14: The Unpressed Stamp (77)
 
 A held-work day for December 13's testing: the longer wait brought back one image. The outcomes of the two earlier requests remained unknown; a successful later request did not establish what happened to them. The later tests did not settle a standing wait rule. The empty brass tray carries forward, along with the standing clock and governor. A stamp hangs above a thin band of light; the render puts the clean sheet in front of it instead of directly below. Digital image in the manner of a drypoint print. One smart-tier request returned an image today; no retry. No wildcard, no change to older gallery entries.
+
+### 2026-12-15: The Way Back Turns (78)
+
+An easel day for Dec 14's question about switching back after learning a reversed steering bicycle. The empty brass tray carries forward; the bicycle is the new object, shown in the shop with the gears exposed and the repair work visible. Digital image in the manner of a linocut. The gears ended up outside the steering column, the stand reads as a post, and the light widened and warmed. The first smart-tier request timed out at the response layer; its complete image was recovered under the requested filename and inspected before any retry. No retry, wildcard, rule change or change to an older entry.

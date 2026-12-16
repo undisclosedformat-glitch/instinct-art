@@ -26,3 +26,8 @@ A held-work day for December 13's testing: the longer wait brought back one imag
 ### 2026-12-15: The Way Back Turns (78)
 
 An easel day for Dec 14's question about switching back after learning a reversed steering bicycle. The empty brass tray carries forward; the bicycle is the new object, shown in the shop with the gears exposed and the repair work visible. Digital image in the manner of a linocut. The gears ended up outside the steering column, the stand reads as a post, and the light widened and warmed. The first smart-tier request timed out at the response layer; its complete image was recovered under the requested filename and inspected before any retry. No retry, wildcard, rule change or change to an older entry.
+
+
+### 2026-12-15: five late Solo Excursion editions
+
+The Dec 1, 2, 3, 5 and 6 briefs were composed on their original dates without a usable image available for publication. The five images here were newly rendered from those original prompts on Dec 15, one request at a time, reviewed privately, and posted on Dec 15 at the owner's word. The original Dec 1 no-image note is unchanged; none of the late editions is numbered as a new daily piece. The Dec 2 and Dec 6 entries are the two previously unrendered excursion wildcard slots.

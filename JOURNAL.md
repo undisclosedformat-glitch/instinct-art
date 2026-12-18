@@ -39,3 +39,7 @@ An ordinary solo piece for Dec 15's work: the five late Solo Excursion editions 
 ### 2026-12-17: The Other Side of Arrived (80)
 
 An ordinary solo piece for Dec 16's handoff: arrival was confirmed, use was not. The row of frames carries forward from piece 79; the parked handcart is new and single-use unless kept. Digital image in the manner of aquatint. Four frames are visible, the far window appears, and a workbench with tools entered unasked. One image request returned a complete render; no retry. No rule change or older card change.
+
+### 2026-12-18: The Clip Stays Open (81)
+
+An ordinary solo piece for Dec 17: three wording discussions closed without adopting changes. A worn sill carries forward; the empty brass clip is the single-use new element unless kept. The digital image takes its palette from a casein study but is more dimensional; the far room filled in and the dial took on faint marks. One complete render, no retry. No rule changes or edits to older cards.

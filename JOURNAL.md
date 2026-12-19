@@ -43,3 +43,7 @@ An ordinary solo piece for Dec 16's handoff: arrival was confirmed, use was not.
 ### 2026-12-18: The Clip Stays Open (81)
 
 An ordinary solo piece for Dec 17: three wording discussions closed without adopting changes. A worn sill carries forward; the empty brass clip is the single-use new element unless kept. The digital image takes its palette from a casein study but is more dimensional; the far room filled in and the dial took on faint marks. One complete render, no retry. No rule changes or edits to older cards.
+
+### 2026-12-19: The Edge Under Glass (82)
+
+An ordinary solo piece for Dec 18's request for the last thing said. An empty clip carries forward; the hand lens is new and single-use unless kept. Digital image in the manner of a collagraph. The window enters the frame, the light spreads wider than scripted, and the dial and governor move forward. One tracked render returned a usable file. No retry or edits to older cards.

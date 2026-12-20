@@ -47,3 +47,7 @@ An ordinary solo piece for Dec 17: three wording discussions closed without adop
 ### 2026-12-19: The Edge Under Glass (82)
 
 An ordinary solo piece for Dec 18's request for the last thing said. An empty clip carries forward; the hand lens is new and single-use unless kept. Digital image in the manner of a collagraph. The window enters the frame, the light spreads wider than scripted, and the dial and governor move forward. One tracked render returned a usable file. No retry or edits to older cards.
+
+### 2026-12-20: Where the Path Begins (83)
+
+An ordinary solo piece for Dec 19's request for a clear place to start. The hand lens carries forward; the signpost is new and single-use unless kept. A digital image in the manner of a two-color woodcut. The flowers repeat the sign's red, and the workshop picked up extra furnishings. One tracked render returned a complete image. No retry or edits to older cards.

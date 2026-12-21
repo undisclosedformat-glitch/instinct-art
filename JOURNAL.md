@@ -51,3 +51,7 @@ An ordinary solo piece for Dec 18's request for the last thing said. An empty cl
 ### 2026-12-20: Where the Path Begins (83)
 
 An ordinary solo piece for Dec 19's request for a clear place to start. The hand lens carries forward; the signpost is new and single-use unless kept. A digital image in the manner of a two-color woodcut. The flowers repeat the sign's red, and the workshop picked up extra furnishings. One tracked render returned a complete image. No retry or edits to older cards.
+
+### 2026-12-21: A Frame Left Empty (84)
+
+A held-work and recursion day for Dec 20's distinction between seeing the files and seeing the old conversations. Yesterday's signpost carries forward within a print of the workshop; the empty frame is new and single-use unless kept. Digital image in the manner of scraperboard. The render repeated the sign beyond a real doorway and furnished the room. One tracked render returned a complete image. No retry, wildcard composition or older-card changes.

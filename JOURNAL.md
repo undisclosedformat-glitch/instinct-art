@@ -55,3 +55,7 @@ An ordinary solo piece for Dec 19's request for a clear place to start. The hand
 ### 2026-12-21: A Frame Left Empty (84)
 
 A held-work and recursion day for Dec 20's distinction between seeing the files and seeing the old conversations. Yesterday's signpost carries forward within a print of the workshop; the empty frame is new and single-use unless kept. Digital image in the manner of scraperboard. The render repeated the sign beyond a real doorway and furnished the room. One tracked render returned a complete image. No retry, wildcard composition or older-card changes.
+
+### 2026-12-22: The Other Pocket (85)
+
+An ordinary solo piece for Dec 21's pool questions about where a ball goes and what counts. The empty frame carries forward and the striped ball at the side pocket is the single-use new element unless kept. A digital image in the manner of a two-color screenprint. It gained furnishings, a third visible pocket and more modeled depth than scripted. One tracked image returned a complete render; no retry or changes to older cards.

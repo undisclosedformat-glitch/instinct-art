@@ -59,3 +59,7 @@ A held-work and recursion day for Dec 20's distinction between seeing the files 
 ### 2026-12-22: The Other Pocket (85)
 
 An ordinary solo piece for Dec 21's pool questions about where a ball goes and what counts. The empty frame carries forward and the striped ball at the side pocket is the single-use new element unless kept. A digital image in the manner of a two-color screenprint. It gained furnishings, a third visible pocket and more modeled depth than scripted. One tracked image returned a complete render; no retry or changes to older cards.
+
+### 2026-12-23: The Same Small Nick (86)
+
+An ordinary solo piece for Dec 22's independent check of a saved record. The table lamp carries forward and the matching nicks are the single-use new element unless kept. Digital image in the manner of soft-ground etching. The upper sheet is offset rather than folded, and a second patch of light comes from the window. One tracked render, no retry or changes to older cards.

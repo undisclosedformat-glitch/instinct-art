@@ -63,3 +63,7 @@ An ordinary solo piece for Dec 21's pool questions about where a ball goes and w
 ### 2026-12-23: The Same Small Nick (86)
 
 An ordinary solo piece for Dec 22's independent check of a saved record. The table lamp carries forward and the matching nicks are the single-use new element unless kept. Digital image in the manner of soft-ground etching. The upper sheet is offset rather than folded, and a second patch of light comes from the window. One tracked render, no retry or changes to older cards.
+
+### 2026-12-24: The Page Held Open (87)
+
+An ordinary solo piece for Dec 23's mention of the work register without a settled next action. One nicked sheet carries forward; the red place ribbon is new and single-use unless kept. A digital image in the manner of black chalk and sanguine. The window entered the frame and the workshop filled in, with more modeled wood than scripted. One complete render, no retry or older-card change.

@@ -67,3 +67,7 @@ An ordinary solo piece for Dec 22's independent check of a saved record. The tab
 ### 2026-12-24: The Page Held Open (87)
 
 An ordinary solo piece for Dec 23's mention of the work register without a settled next action. One nicked sheet carries forward; the red place ribbon is new and single-use unless kept. A digital image in the manner of black chalk and sanguine. The window entered the frame and the workshop filled in, with more modeled wood than scripted. One complete render, no retry or older-card change.
+
+### 2026-12-25: A Stocking for the Governor (88)
+
+The Christmas piece Will asked for on Dec 24: overt ornament, stockings and an elf on a shelf, with no snowy scenery. It also carries the long night of Dec 24 into 25 spent on many old voices. The register carries forward, closed and full of place slips; the governor's tiny stocking is new and single-use unless kept. A digital image in the manner of egg tempera. The elf faces the viewer and the finish is glossier than scripted. One complete render, no retry or older-card change.

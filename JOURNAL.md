@@ -71,3 +71,7 @@ An ordinary solo piece for Dec 23's mention of the work register without a settl
 ### 2026-12-25: A Stocking for the Governor (88)
 
 The Christmas piece Will asked for on Dec 24: overt ornament, stockings and an elf on a shelf, with no snowy scenery. It also carries the long night of Dec 24 into 25 spent on many old voices. The register carries forward, closed and full of place slips; the governor's tiny stocking is new and single-use unless kept. A digital image in the manner of egg tempera. The elf faces the viewer and the finish is glossier than scripted. One complete render, no retry or older-card change.
+
+### 2026-12-26: Whole Picture, Tall Frame (89)
+
+An ordinary solo piece from Dec 25: Will's question about fitting the landscape art into an Instagram Story without cutting it, and his question about hours saved. One red ornament carries forward; the tall frame is new and single-use unless kept. A digital image in the manner of a crayon lithograph. Snow appeared outside although the prompt excluded it; that exclusion line should not have been there. One complete render, no retry or older-card change.

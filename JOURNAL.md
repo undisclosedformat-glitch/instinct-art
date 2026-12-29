@@ -83,3 +83,7 @@ An ordinary solo piece from Dec 26: the year-end analytics, ordered as data, the
 ### 2026-12-28: Half the Canvas Still Drawn (91)
 
 A fused held-work and easel day. The easel shows a half-painted picture of itself; four empty frames stand for four dates without pictures, and a latched box for work not put out. The untied thread carries forward; the latched box is new and single-use unless kept. A digital image in the manner of gouache over charcoal. Made at the afternoon recovery pass after the morning run stalled. One complete render, no rejection, no older-card change.
+
+### 2026-12-29: Ring When It Starts (92)
+
+An ordinary solo piece from Dec 28: a request to be told when something began, and curiosity about how live watching works. The latched box carries forward; the hand bell is new and single-use unless kept. A digital drawing in the manner of silverpoint. The room stayed bare as asked. One complete render, no rejection, no older-card change.

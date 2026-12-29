@@ -15,6 +15,10 @@
    read end to end, CONT-030 shipped to the harness inbox the same hour.
    Meaning: the second seam - another keeper in the house, working the same
    hours, whose diary this loop cannot read.
+2. THE MOTTOED WALLS - approved 2026-09-29 (wild theme #2): may repeat
+   routinely or whenever wanted. Used when the day hands the room a phrase;
+   the Origin line says so. Beside it stands the ledger margin line, approved
+   2026-10-05, its wording left to the render.
 
 Retired: none. Retirement is a crescendo, not a failure.
 

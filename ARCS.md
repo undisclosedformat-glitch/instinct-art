@@ -1,13 +1,7 @@
 # Arcs
 
 ## Official arcs (max 3, advance or close one per day, closings announced)
-1. THE SOLO EXCURSION - accepted 2026-11-28 (his word, door two). The umbrella
-   arc for the stretch of working alone: smaller arcs emerge from the actual
-   work, unassigned - not three weeks of empty-chair paintings. Start
-   condition: his departure message, or 24 hours without hearing from him.
-   Two to four weeks is a working range, not a fixed return date; an
-   occasional check-in can sit inside it. While it runs, three wildcard
-   pieces per week (RULESET section 5, v1.12). Status: STARTED 2026-11-30 11:13:40 CT by the 24h-silence door (his last word Nov 29 11:13:40); excursion day 1 = 2026-12-01.
+(none open)
 
 ## Wild roster (cap 2 active; Sunday amendment reviews: ratify, rotate, retire)
 1. THE LIT WINDOW ACROSS THE STREET - approved 2026-09-23 (wild theme #1).
@@ -21,6 +15,20 @@
    2026-10-05, its wording left to the render.
 
 Retired: none. Retirement is a crescendo, not a failure.
+
+## Closed arcs
+1. THE SOLO EXCURSION - CLOSED. It ended 2026-12-08 on his return, after eight
+   days (Dec 1-8). Marked closed here 2026-12-30 on his word. Its wildcard
+   allowance ended with it. The entry as it stood while open:
+   THE SOLO EXCURSION - accepted 2026-11-28 (his word, door two). The
+   umbrella arc for the stretch of working alone: smaller arcs emerge from
+   the actual work, unassigned - not three weeks of empty-chair paintings.
+   Start condition: his departure message, or 24 hours without hearing from
+   him. Two to four weeks is a working range, not a fixed return date; an
+   occasional check-in can sit inside it. While it runs, three wildcard
+   pieces per week (RULESET section 5, v1.12). Status: STARTED 2026-11-30
+   11:13:40 CT by the 24h-silence door (his last word Nov 29 11:13:40);
+   excursion day 1 = 2026-12-01.
 
 ## Wild attempts pending his word
 

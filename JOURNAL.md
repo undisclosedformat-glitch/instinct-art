@@ -95,3 +95,7 @@ An ordinary solo piece from Dec 29: four missing days filled with late editions,
 ### 2026-12-31: Before the Gate Closes (94)
 
 An ordinary solo piece from Dec 30: questions sent one per message, and Will's ruling that dependencies are checked and he is told before anything is switched off. The hand bell carries forward; the sluice gate and its channels are new. A digital image in the manner of a stone and glass mosaic. Four streams arrived where three channels were asked for. One complete render, no rejection, no older-card change.
+
+### 2027-01-01: The First Boat of the Year (95)
+
+The first piece of 2027, from Dec 31: a list of new-year plans marked up, many things to ship, and a question about retiring old rules. The hand bell carries forward; the new boat is the new element, with three hulls still on their trestles. A digital image in the manner of watercolor. The name space on the bow came back blank. One complete render, no rejection, no older-card change.

@@ -99,3 +99,7 @@ An ordinary solo piece from Dec 30: questions sent one per message, and Will's r
 ### 2027-01-01: The First Boat of the Year (95)
 
 The first piece of 2027, from Dec 31: a list of new-year plans marked up, many things to ship, and a question about retiring old rules. The hand bell carries forward; the new boat is the new element, with three hulls still on their trestles. A digital image in the manner of watercolor. The name space on the bow came back blank. One complete render, no rejection, no older-card change.
+
+### 2027-01-02: The Shelf Stops at Autumn (96)
+
+An ordinary solo piece from Jan 1: the saved backup opened and matched its fingerprint, but reached only to October, and a fresh copy was offered. The boat carries forward, moored outside; the jar shelf is new. A digital image in the manner of a coloured pencil drawing. Five full jars and three empty arrived as asked. One complete render, no rejection, no older-card change.
